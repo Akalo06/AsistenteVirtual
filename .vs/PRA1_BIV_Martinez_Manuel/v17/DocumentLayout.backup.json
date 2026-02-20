@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|c:\\users\\corre\\source\\repos\\2025-2026\\acceso a datos\\pra1_biv_martinez_manuel\\pra1_biv_martinez_manuel\\juegoxaml.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|solutionrelative:pra1_biv_martinez_manuel\\juegoxaml.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|c:\\users\\corre\\source\\repos\\2025-2026\\acceso a datos\\pra1_biv_martinez_manuel\\pra1_biv_martinez_manuel\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|solutionrelative:pra1_biv_martinez_manuel\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|c:\\users\\corre\\source\\repos\\2025-2026\\acceso a datos\\pra1_biv_martinez_manuel\\pra1_biv_martinez_manuel\\juegoxaml.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|solutionrelative:pra1_biv_martinez_manuel\\juegoxaml.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|c:\\users\\corre\\source\\repos\\2025-2026\\acceso a datos\\pra1_biv_martinez_manuel\\pra1_biv_martinez_manuel\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|solutionrelative:pra1_biv_martinez_manuel\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|c:\\users\\corre\\source\\repos\\2025-2026\\acceso a datos\\pra1_biv_martinez_manuel\\pra1_biv_martinez_manuel\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|solutionrelative:pra1_biv_martinez_manuel\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|c:\\users\\corre\\source\\repos\\2025-2026\\acceso a datos\\pra1_biv_martinez_manuel\\pra1_biv_martinez_manuel\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|solutionrelative:pra1_biv_martinez_manuel\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|c:\\users\\corre\\source\\repos\\2025-2026\\acceso a datos\\pra1_biv_martinez_manuel\\pra1_biv_martinez_manuel\\ventanadictado.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|solutionrelative:pra1_biv_martinez_manuel\\ventanadictado.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|c:\\users\\corre\\source\\repos\\2025-2026\\acceso a datos\\pra1_biv_martinez_manuel\\pra1_biv_martinez_manuel\\ventanadictado.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{381BBB72-3B1B-4C78-B4C9-548C3EF6470D}|PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel.csproj|solutionrelative:pra1_biv_martinez_manuel\\ventanadictado.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a5174402-226b-48da-aa5c-91376ed45871}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "juegoxaml.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\juegoxaml.xaml.cs",
+              "RelativeDocumentMoniker": "PRA1_BIV_Martinez_Manuel\\juegoxaml.xaml.cs",
+              "ToolTip": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\juegoxaml.xaml.cs",
+              "RelativeToolTip": "PRA1_BIV_Martinez_Manuel\\juegoxaml.xaml.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAnwNwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T18:42:44.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "juegoxaml.xaml",
+              "DocumentMoniker": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\juegoxaml.xaml",
+              "RelativeDocumentMoniker": "PRA1_BIV_Martinez_Manuel\\juegoxaml.xaml",
+              "ToolTip": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\juegoxaml.xaml",
+              "RelativeToolTip": "PRA1_BIV_Martinez_Manuel\\juegoxaml.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-20T11:24:49.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VentanaDictado.xaml",
+              "DocumentMoniker": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\VentanaDictado.xaml",
+              "RelativeDocumentMoniker": "PRA1_BIV_Martinez_Manuel\\VentanaDictado.xaml",
+              "ToolTip": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\VentanaDictado.xaml",
+              "RelativeToolTip": "PRA1_BIV_Martinez_Manuel\\VentanaDictado.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-20T11:09:15.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\Login.xaml.cs",
+              "RelativeDocumentMoniker": "PRA1_BIV_Martinez_Manuel\\Login.xaml.cs",
+              "ToolTip": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\Login.xaml.cs",
+              "RelativeToolTip": "PRA1_BIV_Martinez_Manuel\\Login.xaml.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAA6wF0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T19:25:43.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\Login.xaml",
+              "RelativeDocumentMoniker": "PRA1_BIV_Martinez_Manuel\\Login.xaml",
+              "ToolTip": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\Login.xaml",
+              "RelativeToolTip": "PRA1_BIV_Martinez_Manuel\\Login.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T19:24:44.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PRA1_BIV_Martinez_Manuel\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\MainWindow.xaml",
+              "RelativeToolTip": "PRA1_BIV_Martinez_Manuel\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T18:09:48.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PRA1_BIV_Martinez_Manuel\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PRA1_BIV_Martinez_Manuel\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAowOYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T18:09:46.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VentanaDictado.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\VentanaDictado.xaml.cs",
+              "RelativeDocumentMoniker": "PRA1_BIV_Martinez_Manuel\\VentanaDictado.xaml.cs",
+              "ToolTip": "C:\\Users\\corre\\source\\repos\\2025-2026\\Acceso a Datos\\PRA1_BIV_Martinez_Manuel\\PRA1_BIV_Martinez_Manuel\\VentanaDictado.xaml.cs",
+              "RelativeToolTip": "PRA1_BIV_Martinez_Manuel\\VentanaDictado.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T11:10:46.478Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1170,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+﻿<Window x:Class="PRA1_BIV_Martinez_Manuel.juegoxaml"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PRA1_BIV_Martinez_Manuel"
+        mc:Ignorable="d"
+          Title="👁 Juego del Parpadeo"
+        Height="550"
+        Width="900"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Icon="/Recursos/logo_blanco.ico">
+
+    <!-- Fondo degradado llamativo -->
+    <Window.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#000000" Offset="0"/>
+            <GradientStop Color="#1F1C2C" Offset="1"/>
+        </LinearGradientBrush>
+    </Window.Background>
+
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- PANEL SUPERIOR -->
+        <Border Background="#111"
+                Padding="15"
+                CornerRadius="0,0,20,20"
+                BorderBrush="#00F5D4"
+                BorderThickness="3">
+
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center" Cursor="">
+
+                <TextBlock Text="🎮 Juego del Parpadeo"
+                           FontSize="22"
+                           FontWeight="Bold"
+                           Foreground="White"
+                           Margin="20"/>
+
+                <ComboBox x:Name="comboCamaras"
+                          Width="150"
+                          Height="35"
+                          Margin="10"
+                          Background="#2D2D44"
+                          Foreground="Black"/>
+
+                <Button x:Name="btnIniciar"
+                        Content="▶ Iniciar partida"
+                        Click="IniciarCamara"
+                        Height="40"
+                        Width="150"
+                        Margin="10"
+                        FontWeight="Bold"
+                        Background="#E63946"
+                        Foreground="White"
+                        BorderThickness="0"
+                        Cursor="Hand">
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border Background="{TemplateBinding Background}"
+                                    CornerRadius="20">
+                                <ContentPresenter HorizontalAlignment="Center"
+                                                  VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Button.Template>
+                </Button>
+
+
+                <!-- Cronómetro destacado -->
+                <StackPanel Orientation="Horizontal" Margin="20,0">
+
+                    <TextBlock Text="⏱ Tiempo:"
+                               FontSize="18"
+                               Foreground="White"
+                               VerticalAlignment="Center"
+                               Margin="5"/>
+
+                    <Border Background="#00B4D8"
+                            CornerRadius="15"
+                            Padding="10"
+                            Margin="5">
+
+                        <TextBlock x:Name="tiempo"
+                                   Text="00:00"
+                                   FontSize="20"
+                                   FontWeight="Bold"
+                                   Foreground="White"/>
+                    </Border>
+
+                </StackPanel>
+
+            </StackPanel>
+        </Border>
+
+        <!-- AREA DE CAMARA -->
+        <Grid Background="LightCoral" Margin="0,105,0,0" Grid.RowSpan="2">
+
+            <Border Background="Black"
+                    CornerRadius="20"
+                    Margin="30"
+                    BorderBrush="#00F5D4"
+                    BorderThickness="3">
+
+                <Image x:Name="imgCamara"
+                       Stretch="UniformToFill"/>
+            </Border>
+
+            <!-- Estado superpuesto -->
+            <TextBlock x:Name="txtEstado"
+                       Text="¡No parpadees!"
+                       FontSize="28"
+                       FontWeight="Bold"
+                       Foreground="Red"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Bottom"
+                       Margin="0,0,0,40"/>
+
+        </Grid>
+
+    </Grid>
+</Window>

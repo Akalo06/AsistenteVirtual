@@ -1,0 +1,87 @@
+﻿<Window x:Class="PRA1_BIV_Martinez_Manuel.VentanaDictado"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PRA1_BIV_Martinez_Manuel"
+        mc:Ignorable="d"
+        Title="📝 Modo Dictado"
+        Height="500"
+        Width="750"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Icon="/Recursos/logo_blanco.ico">
+
+    <!-- Fondo degradado moderno -->
+    <Window.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="Yellow" Offset="0"/>
+            <GradientStop Color="#243B55" Offset="0.7"/>
+        </LinearGradientBrush>
+    </Window.Background>
+
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- BARRA SUPERIOR -->
+        <Border Background="#111827"
+                Padding="15"
+                CornerRadius="0,0,20,20"
+                BorderBrush="#00F5D4"
+BorderThickness="3">
+
+            <DockPanel>
+
+                <!-- Título -->
+                <TextBlock Text="🎙 Modo Dictado Activo"
+                           FontSize="20"
+                           FontWeight="Bold"
+                           Foreground="White"
+                           DockPanel.Dock="Left"/>
+
+                <!-- Indicador de grabación -->
+                <StackPanel Orientation="Horizontal"
+                            DockPanel.Dock="Right"
+                            VerticalAlignment="Center">
+
+                    <Ellipse Width="15"
+                             Height="15"
+                             Fill="Red"
+                             Margin="5"/>
+
+                    <TextBlock Text="Escuchando..."
+                               Foreground="White"
+                               FontWeight="SemiBold"
+                               VerticalAlignment="Center"/>
+                </StackPanel>
+
+            </DockPanel>
+        </Border>
+
+        <!-- ÁREA DE TEXTO -->
+        <Border Grid.Row="1"
+                Margin="20"
+                Background="#1F2937"
+                CornerRadius="15"
+                Padding="15"
+                BorderBrush="#00F5D4"
+                BorderThickness="3">
+
+            <RichTextBox x:Name="txtDictado"
+                         Background="#1F2937"
+                         Foreground="White"
+                         FontSize="18"
+                         AcceptsReturn="True"
+                         VerticalScrollBarVisibility="Auto"
+                         BorderThickness="0"
+                         CaretBrush="White"/>
+
+        </Border>
+
+    </Grid>
+</Window>
+

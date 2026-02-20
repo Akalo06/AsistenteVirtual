@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<grammar version="1.0"
+         xmlns="http://www.w3.org/2001/06/grammar"
+         xml:lang="es-ES"
+         root="comando">
+
+	<rule id="comando" scope="public">
+		<one-of>
+			<item>hola</item>
+			<item>qué hora es</item>
+			<item>cerrar programa</item>
+			<item>cómo te llamas</item>
+			<item>abrir bloc de notas</item>
+			<item>abrir calculadora</item>
+			<item>abrir navegador</item>
+			<item>abrir explorador</item>
+			<item>abrir paint</item>
+			<item>abrir cmd</item>
+			<item>abrir word</item>
+			<item>abrir excel</item>
+			<item>adios</item>
+			<item>salir</item>
+			<item>abrir correos</item>
+			<item>cuentame un chiste</item>
+			<item>juguemos piedra papel tijeras</item>
+			<item>juguemos a quien pestañee primero pierde</item>
+			<item>modo dictado</item>
+			<item>cerrar dictado</item>
+			<item>buscar</item>
+		</one-of>
+	</rule>
+
+</grammar>
